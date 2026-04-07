@@ -13,7 +13,7 @@ This repository aims to compile a curated list of exceptional data curation idea
 - [Lilac](https://github.com/lilacai/lilac): Lilac is a tool for exploration, curation and quality control of datasets for training, fine-tuning and monitoring LLMs.
 
 ## Mining
-- [Lightly.ai](https://www.lightly.ai/): Lightly selects the subset of your data with the biggest impact on model accuracy, allowing you to improve your model iteratively by using the best data for retraining.
+- [LightlyStudio](https://github.com/lightly-ai/lightly-studio): An open source tool to curate and manage vision datasets using embedding-based auto-selection to find diverse, representative samples with the biggest impact on model accuracy.
 
 ## Visualization
 - [Nomic Atlas](https://github.com/nomic-ai/nomic): Atlas automatically organizes your data into topics informed by the latent contents of your embeddings. 
